@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAFAEL JALANDONI | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,600;1,9..40,300&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-follower" id="cursorFollower"></div>
+
+    <nav id="navbar">
+        <div class="logo">RAFAEL<span>.</span></div>
+        <ul class="nav-links">
+            <li><a href="#home"      class="nav-link">Home</a></li>
+            <li><a href="#about"     class="nav-link">About</a></li>
+            <li><a href="#education" class="nav-link">Education</a></li>
+            <li><a href="#skills"    class="nav-link">Skills</a></li>
+            <li><a href="#projects"  class="nav-link">Projects</a></li>
+            <li><a href="#contact"   class="nav-link">Contact</a></li>
+        </ul>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+
+    <div class="mobile-menu" id="mobileMenu">
+        <ul>
+            <li><a href="#home"      class="mob-link">Home</a></li>
+            <li><a href="#about"     class="mob-link">About</a></li>
+            <li><a href="#education" class="mob-link">Education</a></li>
+            <li><a href="#skills"    class="mob-link">Skills</a></li>
+            <li><a href="#projects"  class="mob-link">Projects</a></li>
+            <li><a href="#contact"   class="mob-link">Contact</a></li>
+        </ul>
+    </div>
+
+    <section id="home" class="hero">
+        <canvas id="particleCanvas"></canvas>
+        <div class="hero-content">
+            <div class="hero-badge">BSIT Student ✦ Open to Opportunities</div>
+            <h1 class="hero-title">
+                <span class="line">Hi, I'm</span>
+                <span class="line name-line"><span class="highlight">Rafael</span></span>
+                <span class="line">Jalandoni</span>
+            </h1>
+            <p class="hero-sub">BSIT Student &amp; Aspiring Developer</p>
+            <div class="hero-btns">
+                <a href="#projects" class="btn primary">
+                    <span>View Projects</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+                <a href="#contact" class="btn secondary">
+                    <span>Contact Me</span>
+                </a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="about-inner">
+            <div class="about-label reveal">About Me</div>
+            <div class="about-grid">
+                <div class="about-text reveal" data-delay="100">
+                    <h2>Building things with<br><em>code &amp; curiosity.</em></h2>
+                    <p>I'm a BSIT student in GRC who loves turning ideas into real, working software. I enjoy exploring both front-end design and back-end logic — always looking for problems worth solving and projects worth building.</p>
+                    <p class="about-p2">When I'm not coding, I'm reading about new tech, tinkering with side projects, or collaborating with fellow students on something cool.</p>
+                </div>
+                <div class="about-img-wrap reveal" data-delay="200">
+                    <div class="about-img-box">
+                        <div class="about-img-glow"></div>
+                        <div class="about-avatar">
+                            <img src="Me.jpg" alt="Rafael Jalandoni">
+                        </div>
+                        <div class="about-badge-float">
+                            <span class="badge-dot"></span>
+                            Student Developer
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="education" class="education">
+        <div class="section-inner">
+            <div class="about-label reveal">Education</div>
+            <h2 class="section-title reveal" data-delay="80">Where I've <em>Studied</em></h2>
+
+            <div class="edu-timeline">
+
+                <div class="edu-entry reveal" data-delay="100">
+                    <div class="edu-line-wrap">
+                        <div class="edu-dot"></div>
+                        <div class="edu-line"></div>
+                    </div>
+                    <div class="edu-card">
+                        <div class="edu-meta">
+                            <span class="edu-year">2026 – Present</span>
+                            <span class="edu-badge">Current</span>
+                        </div>
+                        <h3>Bachelor of Science in Information Technology</h3>
+                        <p class="edu-school"><i class="fas fa-university"></i> Global Reciprocal Colleges</p>
+                        <p class="edu-desc">Studying core fundamentals: data structures, algorithms, software engineering, databases, and computer networks. Currently in 1st year.</p>
+                    </div>
+                </div>
+
+                <div class="edu-entry reveal" data-delay="200">
+                    <div class="edu-line-wrap">
+                        <div class="edu-dot"></div>
+                    </div>
+                    <div class="edu-card">
+                        <div class="edu-meta">
+                            <span class="edu-year">2023 – 2025</span>
+                        </div>
+                        <h3>Senior High School — ICT Strand</h3>
+                        <p class="edu-school"><i class="fas fa-school"></i> Dalandanan National High School</p>
+                        <p class="edu-desc">Specialized in Information and Communication Technology. Built a foundation in Hardware and trouble Shooting.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="skills-section">
+        <div class="section-inner">
+            <div class="about-label reveal">Skills</div>
+            <h2 class="section-title reveal" data-delay="80">What I <em>Work With</em></h2>
+
+            <div class="skills-grid">
+
+                <div class="skill-group reveal" data-delay="100">
+                    <div class="skill-group-icon"><i class="fas fa-code"></i></div>
+                    <h3>Languages</h3>
+                    <div class="skill-chips">
+                        <span class="skill-chip">little on javascript</span>
+                        <span class="skill-chip">C#</span>
+                        <span class="skill-chip">HTML / CSS</span>
+                    </div>
+                </div>
+
+                <div class="skill-group reveal" data-delay="200">
+                    <div class="skill-group-icon"><i class="fas fa-layer-group"></i></div>
+                    <h3>Frameworks &amp; Tools</h3>
+                    <div class="skill-chips">
+                        <span class="skill-chip">Git / GitHub</span>
+                        <span class="skill-chip">Photoshop</span>
+                        <span class="skill-chip">Figma</span>
+                    </div>
+                </div>
+
+                <div class="skill-group reveal" data-delay="300">
+                    <div class="skill-group-icon"><i class="fas fa-brain"></i></div>
+                    <h3>Soft Skills</h3>
+                    <div class="skill-chips">
+                        <span class="skill-chip">Problem Solving</span>
+                        <span class="skill-chip">Teamwork</span>
+                        <span class="skill-chip">Communication</span>
+                        <span class="skill-chip">Time Management</span>
+                        <span class="skill-chip">Hardware and troubleshooting</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects">
+        <div class="projects-inner">
+            <div class="section-header">
+                <div class="about-label reveal">Projects</div>
+                <h2 class="section-title reveal" data-delay="80">Things I've <em>Built</em></h2>
+            </div>
+
+            <div class="project-list">
+
+                <div class="project-item reveal" data-num="01" data-delay="100">
+                    <div class="project-img-wrap">
+                        <div class="project-img pi-1">
+                            <img src="Project 1.jpg" alt="Pizza Delivery app">
+                            <div class="img-overlay"><span>Pizza Delivery app</span></div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-num">01</div>
+                        <div class="project-tags">
+                            <span>HTMl</span><span>CSS</span><span>Javascript</span>
+                        </div>
+                        <h3>Pizza Delivery app</h3>
+                        <p>A web application built with HTML, CSS, and JavaScript that allows users to browse menu items, add them to a cart, and place orders for delivery. Features a responsive design and a user-friendly interface.</p>
+                        <div class="project-links">
+                            <a href="https://shadow01153.github.io/1st-sem-project/" target="_blank" rel="noopener" class="project-link">
+                                <i class="fab fa-github"></i> GitHub
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-item reveal" data-num="02" data-delay="200">
+                    <div class="project-img-wrap">
+                        <div class="project-img pi-2">
+                            <img src="Project 2.jpg" alt="Figma delivery app prototype">
+                            <div class="img-overlay"><span>Figma delivery app prototype</span></div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-num">02</div>
+                        <div class="project-tags">
+                            <span>Figma</span><span>UI/UX Design</span>
+                        </div>
+                        <h3>Figma delivery app prototype</h3>
+                        <p>A responsive web app prototype built with Figma that showcases the user interface and user experience for a pizza delivery service. Features include a modern design, intuitive navigation, and seamless user interactions.</p>
+                        <div class="project-links">
+                            <a href="https://www.figma.com/make/HR5l47cdI164LK1ZayOjVN/for-my-final-project-in-ITC--Community-?p=f&t=JlcQZviAH556vhQj-0&fullscreen=1" target="_blank" rel="noopener" class="project-link">
+                                <i class="fab fa-figma"></i> Figma
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="contact-inner">
+            <div class="about-label reveal">Contact</div>
+            <h2 class="contact-title reveal" data-delay="80">Let's connect<br><em>and build.</em></h2>
+            <p class="contact-sub reveal" data-delay="160">Open to collaborations, internships, or just a good chat about tech.</p>
+            <a href="mailto:rafeljalandoni66@gmail.com" class="email-btn reveal" data-delay="240">
+                rafaeljalandoni66@gmail.com
+                <i class="fas fa-arrow-right"></i>
+            </a>
+            <div class="socials reveal" data-delay="300">
+    <a href="https://github.com/SHADOW01153" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub">
+        <i class="fab fa-github"></i>
+        <span>GitHub</span>
+    </a>
+                <a href="https://www.facebook.com/rafael.jalandoni.71" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Facebook">
+                    <i class="fab fa-facebook"></i>
+                    <span>Facebook</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-inner">
+            <span class="logo-sm">RAFAEL<span>.</span></span>
+            <p>&copy; 2026 Rafael Jalandoni.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
